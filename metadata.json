@@ -1,0 +1,6 @@
+{
+  "name": "F-Tech Admission Automation System",
+  "description": "An enterprise-grade, fully automated landing page, lead capture, CRM, counseling, and reporting platform for F-Tech Skill Development.",
+  "requestFramePermissions": ["clipboard-read", "clipboard-write"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
